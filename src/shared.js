@@ -1703,6 +1703,10 @@ export const forceNavigator = {
 			"lightning": "/lightning/setup/WorkflowSettings/home",
 			"classic": "/_ui/core/workflow/WorkflowSettingsUi?retURL=%2Fui%2Fsetup%2FSetup%3Fsetupid%3DWorkflow&setupid=WorkflowSettings"
 		},
+		"setup.processBuilder": {
+			"lightning": "/lightning/setup/ProcessAutomation/home",
+			"classic": "/processui/processui.app?retURL=%2Fui%2Fsetup%2FSetup%3Fsetupid%3DWorkflow&setupid=ProcessAutomation&SetupDomainProbePassed=true"
+		},
 		"setup.apexClasses": {
 			"lightning": "/lightning/setup/ApexClasses/home",
 			"classic": "/01p?retURL=%2Fsetup%2Fintegratesplash.jsp%3Fsetupid%3DDevToolsIntegrate%26retURL%3D%252Fui%252Fsetup%252FSetup%253Fsetupid%253DDevToolsIntegrate&setupid=ApexClasses"
