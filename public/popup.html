@@ -6,41 +6,28 @@ body {width:400px}
 </style>
 	</head>
 	<body>
-		<div id="siteAccess" style="border:1px solid #c33;padding:4px;margin-bottom:1em" hidden>
-			<p>The Navigator isn't allowed on every Salesforce page yet, so it won't show up on some of them (like Setup).</p>
-			<button id="allowSiteAccess">Allow access</button>
-			<p><small>Then refresh any open Salesforce pages.</small></p>
-		</div>
 		<div style="border:1px solid #ddd;margin-bottom:1em">
 			<h4 style="padding:4px">Default shortcut keys<br/><small>(customize your options at chrome://extensions/shortcuts, or in Firefox at about:addons > gear icon > Manage Extension Shortcuts)</small></h4>
 			<ul>
 				<li>Control + Shift + Space: Navigator Bar</li>
+				<li><i>(open a search result in a new tab by pressing Shift+Enter)</i></li>
 				<li>Control + Shift + A: Lightning App Menu (Control + Shift + L in Firefox)</li>
 				<li>Control + Shift + 1: Tasks</li>
 				<li>Control + Shift + 2: Reports</li>
 			</ul>
 		</div>
 		<ul>
-			<li>[NEW FEATURE] Add tasks on the fly by typing "! [your task]"</li>
-			<li>[NEW FEATURE] Search all records with "? [search terms]"</li>
+			<li>Add tasks on the fly by typing "! [your task]"</li>
+			<li>Search all records with "? [search terms]"</li>
 			<li>Go to your Home page with "Home"</li>
 			<li>Object List views with "List [Object]"</li>
 			<li>Create a new record with "New [Object]"</li>
 			<li>Go directly a Setup page by typing it's name</li>
 			<li>Access Object customizations with "[Object] [Section]" (e.g. "Contact Fields")</li>
-			<li>Switch between Lightning and Classic with "Toggle Lightning"</li>
 			<li>Login as another user with "Login as [partial match of username]"</li>
 		</ul>
-		<p>If you have any issues with stuff missing, type "refresh metadata" in the navigator, hit enter, then refresh the page and try again.</p>
-<!--     <p>
-			<input type="checkbox" name="detailedMode" class="detailedMode" id="detailedMode"/>
-			<label for="detailedMode">Use Detailed Mode? (allows direct access to custom object subpages, potential performance hit)</label>
-		</p>
- -->
-<!--      <input type="button" value="Save" id="save">
- -->
- 
-		<p>Submit any issues on <a href="https://github.com/dannysummerlin/force-navigator" target="_blank">github</a> :)</p>
+		<p>If you have any issues with missing items, type "refresh metadata" in the navigator, hit enter, then refresh the page and try again.</p> 
+		<p>Submit any issues on <a href="https://github.com/clutchlabsapp/force-navigator" target="_blank">github</a> :)</p>
 		<script src="popup.js"></script>
 	</body>
 </html>

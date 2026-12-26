@@ -101,7 +101,7 @@ const goToUrl = (targetUrl, newTab, tab)=>{
 		const re = new RegExp("\\w+-extension:\/\/"+chrome.runtime.id,"g")
 		targetUrl = targetUrl.replace(re,'')
 		let newUrl
-		if(targetUrl.includes('-extension:'))
+		if(targetUrl.includes('-extension:') || targetUrl.startsWith('https://'))
 			newUrl = targetUrl
 		else {
 			const path = targetUrl.match(/.*?\.com(.*)/)
